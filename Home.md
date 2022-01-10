@@ -1,10 +1,10 @@
 Project goal: Migrate existing DRC content from old DSpace application and shutdown the old platform
 
 Scope:
-* Develop a new repository application
+* Develop a new repository application that can support the current DRC content
 * Deploy new application to hosting environment
-* Clean up and migrate existing DRC content
-* Sunset the old DSpace application/environment
+* Clean up and migrate existing DRC content to new platform
+* Sunset the old DSpace platform
 
 Timeline: 
 * January 2022: Project restart
