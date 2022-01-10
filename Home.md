@@ -23,11 +23,20 @@ Reasons for migrating away from current DRC platform:
 
 ## New Samvera platform
 
-Major features required to support DRC content:
-* Handles (preserve the current perma-links)
-
 New application
 * A Samvera-based Hyrax application
+* Same underlying application as Scholar@UC
+
+Major features required to support DRC content:
+* Handles (preserve the current perma-links)
+* Metadata field management (allinson flex)
+* gui ingest/export
+* batch editing (round tripping)
+* items by collection instead of work
+* enhanced search and browse
+* archival master support
+
+
 
 
 Project history:
