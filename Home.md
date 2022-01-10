@@ -12,12 +12,16 @@ Timeline:
 * Summer 2022: Migrate DRC content to new application
 * August 2022: Sunset old DRC platform
 
+## Current (obsolete) DSpace platform
+
 Reasons for migrating away from current DRC platform:
 * DSpace software is old and highly customized - cannot be upgraded
 * DSpace software is vulnerable to security issues
 * Several features are broken and cannot easily be fixed (image viewer, OAI export, etc.)
 * IT@UC is unable to continue supporting the Oracle database
 * Interface is outdated
+
+## New Samvera platform
 
 Major features required to support DRC content:
 * Handles (preserve the current perma-links)
