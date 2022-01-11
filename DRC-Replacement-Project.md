@@ -22,10 +22,12 @@ Tentative timeline:
 
 DRC:
 * https://drc.libraries.uc.edu
+* Moved from OhioLINK to UC in 2014
+* DSpace 1.8.2 (released 2/24/2012)
 * Images, audio, PDFs, etc.
 * Over 600,000 items
 * ~60 collections
-* 9 terabytes
+* ~9 terabytes of content
 * Cincinnati Birth and Death Records: 530,517 items
 
 Reasons for migrating away from current DRC platform:
@@ -74,3 +76,6 @@ Terminology:
   * sprint
   * standup
   * swarm
+  * kanban
+* GitHub
+  * issue
