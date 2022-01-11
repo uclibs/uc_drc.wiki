@@ -14,7 +14,12 @@ Timeline:
 
 ## Current (obsolete) DSpace platform
 
-https://drc.libraries.uc.edu
+[drc.libraries.uc.edu](https://drc.libraries.uc.edu)
+* Over 600,000 items
+* Images, audio, PDFs, etc.
+* # collections
+* size
+* Cincinnati Birth and Death Records: 530,517 items
 
 Reasons for migrating away from current DRC platform:
 * DSpace software is old and highly customized - cannot be upgraded
@@ -53,4 +58,9 @@ Development:
 Terminology:
 * Samvera
 * Hyrax
+* work
+* fileset
+* collection
+* community
+* item
 
