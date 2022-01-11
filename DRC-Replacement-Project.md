@@ -48,5 +48,7 @@ Development:
 * [Sprints](https://github.com/uclibs/uc_drc/milestones)
 * [Sandbox application (coming soon)](#)
 
-
+Terminology:
+* Samvera
+* Hyrax
 
