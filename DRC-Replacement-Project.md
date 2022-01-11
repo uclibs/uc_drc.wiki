@@ -18,7 +18,7 @@ Timeline:
 * Images, audio, PDFs, etc.
 * Over 600,000 items
 * ~60 collections
-* TB
+* 9 terabytes
 * Cincinnati Birth and Death Records: 530,517 items
 
 Reasons for migrating away from current DRC platform:
