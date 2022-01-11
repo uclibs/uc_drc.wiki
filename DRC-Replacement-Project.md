@@ -8,7 +8,7 @@ Scope:
 
 Project history:
 * March 2020: Task force charged in March 2020
-* 2020: Meetings and initial application developed
+* 2020: Planning, metadata work, and initial application developed
 * January - Feb 2021: development sprints
 * March - December 2021: pause and regroup
 
