@@ -14,7 +14,8 @@ Tentative timeline:
 
 ## Current (obsolete) DSpace platform
 
-[drc.libraries.uc.edu](https://drc.libraries.uc.edu)
+DRC:
+* https://drc.libraries.uc.edu
 * Images, audio, PDFs, etc.
 * Over 600,000 items
 * ~60 collections
