@@ -71,6 +71,7 @@ Terminology:
   * **Hyrax**: digital repository engine based on the Samvera framework
   * **fileset**: a single file and it's technical metadata
   * **work**: group of files related by common metadata
+  * **work type**: the metadata profile for a work
   * **collection**: a group of related works and/or collections
   * **Allinson Flex**: metadata modeling implementation
   * **Bulkrax**: import/export implementation
