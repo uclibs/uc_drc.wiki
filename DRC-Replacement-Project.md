@@ -62,18 +62,18 @@ Development:
 * [Sandbox application (coming soon)](#)
 
 Terminology:
-* DSpace: open source digital repository application
-  * bitstream: a single file
-  * item: group of files related by common metadata
-  * collection: a group of related items
-  * community: a group of collections or sub-communities
-* Samvera: community for developing open source frameworks and solutions for digital collections
-  * Hyrax: digital repository engine based on the Samvera framework
-  * fileset: a single file and it's technical metadata
-  * work: group of files related by common metadata
-  * collection: a group of related works and/or collections
-  * Allinson Flex: metadata modeling implementation
-  * Bulkrax: import/export implementation
+* **DSpace**: open source digital repository application
+  * **bitstream**: a single file
+  * **item**: group of files related by common metadata
+  * **collection**: a group of related items
+  * **community**: a group of collections or sub-communities
+* **Samvera**: community for developing open source frameworks and solutions for digital collections
+  * **Hyrax**: digital repository engine based on the Samvera framework
+  * **fileset**: a single file and it's technical metadata
+  * **work**: group of files related by common metadata
+  * **collection**: a group of related works and/or collections
+  * **Allinson Flex**: metadata modeling implementation
+  * **Bulkrax**: import/export implementation
 * Agile development
   * sprint
   * standup
