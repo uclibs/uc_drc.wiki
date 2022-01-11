@@ -63,4 +63,7 @@ Terminology:
 * collection
 * community
 * item
+* agile development
+  * sprint
+  * standup
 
