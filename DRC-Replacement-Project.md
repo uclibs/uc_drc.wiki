@@ -15,10 +15,10 @@ Timeline:
 ## Current (obsolete) DSpace platform
 
 [drc.libraries.uc.edu](https://drc.libraries.uc.edu)
-* Over 600,000 items
 * Images, audio, PDFs, etc.
-* num of collections
-* size
+* Over 600,000 items
+* ~60 collections
+* TB
 * Cincinnati Birth and Death Records: 530,517 items
 
 Reasons for migrating away from current DRC platform:
