@@ -62,17 +62,17 @@ Development:
 * [Sandbox application (coming soon)](#)
 
 Terminology:
-* Samvera
-  * Hyrax
-  * work
-  * fileset
-  * collection
-  * Allinson Flex
-  * Bulkrax
-* DSpace
+* DSpace: open source digital repository application
   * community
   * collection
   * item
+* Samvera: community for developing open source frameworks and solutions for digital collections
+  * Hyrax: digital repository engine based on the Samvera framework
+  * fileset: a single file and it's technical metadata
+  * work: group of files related by common metadata
+  * collection: a group of works and/or collections
+  * Allinson Flex: metadata modeling implementation
+  * Bulkrax: import/export implementation
 * Agile development
   * sprint
   * standup
