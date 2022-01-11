@@ -43,7 +43,7 @@ New application
 * A Samvera-based Hyrax application
 * Same underlying application as Scholar@UC
 
-Major features required to support DRC content:
+[Major features required to support DRC content](https://github.com/uclibs/uc_drc/labels/1.0%20feature):
 * Handles (preserve the current perma-links)
 * Metadata field management (using Allinson Flex)
 * GUI-based ingest/export (using Bulkrax)
@@ -51,6 +51,7 @@ Major features required to support DRC content:
 * Limiting works to a single collection
 * enhanced search and browse
 * archival master support
+* OAI-PMH
 
 ## Links and resources
 
