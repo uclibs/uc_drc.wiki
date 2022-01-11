@@ -6,6 +6,12 @@ Scope:
 * Clean up and migrate existing DRC content to new platform
 * Sunset the old DSpace platform
 
+Project history:
+* March 2020: Task force charged in March 2020
+* 2020: Meetings and initial application developed
+* January - Feb 2021: development sprints
+* March - December 2021: pause and regroup
+
 Tentative timeline: 
 * January 2022: Project restart
 * February - May 2022: Develop software
