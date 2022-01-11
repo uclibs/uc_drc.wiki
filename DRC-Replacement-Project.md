@@ -43,16 +43,12 @@ New application
 
 Major features required to support DRC content:
 * Handles (preserve the current perma-links)
-* Metadata field management (allinson flex)
-* gui ingest/export
-* batch editing (round tripping)
-* items by collection instead of work
+* Metadata field management (using Allinson Flex)
+* GUI-based ingest/export (using Bulkrax)
+* Batch editing (round tripping)
+* Limiting works to a single collection
 * enhanced search and browse
 * archival master support
-
-
-Project history:
-
 
 ## Links and resources
 
@@ -64,13 +60,17 @@ Development:
 
 Terminology:
 * Samvera
-* Hyrax
-* work
-* fileset
-* collection
-* community
-* item
-* agile development
+  * Hyrax
+  * work
+  * fileset
+  * collection
+  * Allinson Flex
+  * Bulkrax
+* DSpace
+  * community
+  * collection
+  * item
+* Agile development
   * sprint
   * standup
-
+  * swarm
