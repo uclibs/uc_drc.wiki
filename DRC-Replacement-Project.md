@@ -17,7 +17,7 @@ Timeline:
 [drc.libraries.uc.edu](https://drc.libraries.uc.edu)
 * Over 600,000 items
 * Images, audio, PDFs, etc.
-* # collections
+* num of collections
 * size
 * Cincinnati Birth and Death Records: 530,517 items
 
