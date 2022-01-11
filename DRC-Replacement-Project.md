@@ -37,12 +37,15 @@ Major features required to support DRC content:
 * archival master support
 
 
-
-
 Project history:
 
 
-Links and resources:
+## Links and resources
+
+Development:
+* [Project kanban board](https://github.com/uclibs/uc_drc/projects/1)
+* [Issues (features, bugs, etc.)](https://github.com/uclibs/uc_drc/issues)
+* [Sandbox application (coming soon)[(#)
 
 
 
