@@ -14,6 +14,8 @@ Timeline:
 
 ## Current (obsolete) DSpace platform
 
+https://drc.libraries.uc.edu
+
 Reasons for migrating away from current DRC platform:
 * DSpace software is old and highly customized - cannot be upgraded
 * DSpace software is vulnerable to security issues
