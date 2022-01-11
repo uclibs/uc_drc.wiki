@@ -45,6 +45,7 @@ Project history:
 Development:
 * [Project kanban board](https://github.com/uclibs/uc_drc/projects/1)
 * [Issues (features, bugs, etc.)](https://github.com/uclibs/uc_drc/issues)
+* [Sprints](https://github.com/uclibs/uc_drc/milestones)
 * [Sandbox application (coming soon)](#)
 
 
