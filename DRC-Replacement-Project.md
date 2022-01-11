@@ -6,7 +6,7 @@ Scope:
 * Clean up and migrate existing DRC content to new platform
 * Sunset the old DSpace platform
 
-Timeline: 
+Tentative timeline: 
 * January 2022: Project restart
 * February - May 2022: Develop software
 * Summer 2022: Migrate DRC content to new application
